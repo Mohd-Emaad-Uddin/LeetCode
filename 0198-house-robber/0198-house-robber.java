@@ -23,7 +23,7 @@ class Solution {
             return dp[idx];
         int pick = memoization(idx-2, arr, dp) + arr[idx];
 
-        int notPick = memoization(idx-1, arr, dp);
+        int notPick = memoization(idx-1, arr, dp) + 0;
 
         return dp[idx] = Math.max(pick, notPick);
     }
@@ -44,6 +44,23 @@ class Solution {
         return dp[n-1];
     }
 
+    private int spaceOpt(int[] arr) {
+        int prev2 = 0, prev1 = arr[0];
+        int n = arr.length;
+
+        for(int i=1; i<n; i++) {
+            int pick = arr[i] + prev2;
+            int notPick = 0 + prev1;
+
+            int curr = Math.max(pick, notPick);
+
+            prev2 = prev1;
+            prev1 = curr;
+        }
+
+        return prev1;
+    }
+
     public int rob(int[] arr) {
         int n = arr.length;
         int[] dp = new int[n];
@@ -51,6 +68,7 @@ class Solution {
         // return helper(n-1, arr);
 
         // return memoization(n-1, arr, dp);
-        return tabulation(arr, dp);
+        // return tabulation(arr, dp);
+        return spaceOpt(arr);
     }
 }
