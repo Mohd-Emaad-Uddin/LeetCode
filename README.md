@@ -170,6 +170,7 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0062-unique-paths) |
 | [0119-pascals-triangle-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0198-house-robber) |
@@ -195,6 +196,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0263-ugly-number) |
@@ -548,4 +550,8 @@
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/1192-critical-connections-in-a-network) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
