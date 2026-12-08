@@ -53,6 +53,35 @@ class Solution {
         return dp[0][0];
     } 
 
+    private int spaceOpt(int n, int m, int[][] grid) {
+        int[] prev = new int[m];
+        prev[m-1] = 1;
+
+        for(int i=n-1; i>=0; i--) {
+            int[] temp = new int[m];
+            for(int j=m-1; j>=0; j--) {
+                if(grid[i][j] == 1)
+                    temp[j] = 0;
+
+                else if(i == n-1 && j == m-1)
+                    temp[j] = 1;
+                else {
+                    int down = 0, right = 0;
+                    down = prev[j];
+                    if(j < m-1) 
+                        right = temp[j+1];
+
+                    temp[j] = right + down;
+                }
+            }
+
+            prev = temp;
+        }
+
+        return prev[0];
+
+    }
+
     public int uniquePathsWithObstacles(int[][] grid) {
         int n = grid.length;
         int m = grid[0].length;
@@ -67,6 +96,7 @@ class Solution {
         }
 
         // return memoization(0, 0, n, m, grid, dp);
-        return tabulation(n, m, grid, dp);
+        // return tabulation(n, m, grid, dp);
+        return spaceOpt(n, m, grid);
     }
 }
