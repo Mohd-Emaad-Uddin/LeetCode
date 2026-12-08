@@ -48,6 +48,31 @@ class Solution {
         return dp[0][0];
     }
 
+    private int spaceOpt(int n, int m) {
+        int[] prev = new int[m];
+        prev[m-1] = 0;
+
+        for(int i=n-1; i>=0; i--) {
+            int[] temp = new int[m];
+            for(int j=m-1; j>=0; j--) {
+                if(i == n-1 && j == m-1)
+                    temp[j] = 1;
+                else {
+                    int down = 0, right = 0;
+                    down = prev[j];
+                    if(j < m-1)
+                        right = temp[j+1];
+
+                    temp[j] = down + right;
+                }
+            }
+
+            prev = temp;
+        }
+
+        return prev[0];
+    }
+
     public int uniquePaths(int n, int m) {
         int[][] dp = new int[n][m];
         // for(int[] arr: dp) {
@@ -56,6 +81,7 @@ class Solution {
 
         // return helper(0, 0, n, m);
         // return memoization(0, 0, n, m, dp);
-        return tabulation(n, m, dp);
+        // return tabulation(n, m, dp);
+        return spaceOpt(n, m);
     }
 }
