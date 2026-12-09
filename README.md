@@ -111,6 +111,7 @@
 | [0057-insert-interval](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0119-pascals-triangle-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0135-candy) |
@@ -175,6 +176,7 @@
 | [0062-unique-paths](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0119-pascals-triangle-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0264-ugly-number-ii) |
