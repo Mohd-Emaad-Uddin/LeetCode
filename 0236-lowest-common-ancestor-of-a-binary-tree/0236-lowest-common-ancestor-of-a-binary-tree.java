@@ -9,24 +9,14 @@
  */
 class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
-        if(root == null)
-            return null;
-        if(root == p || root == q)
-            return root;
-
-        TreeNode leftLCA = lowestCommonAncestor(root.left, p, q); 
-        TreeNode rightLCA = lowestCommonAncestor(root.right, p, q); 
-
-        if(leftLCA == null && rightLCA == null)
-            return null;
-        
-        else if(leftLCA == null)
-            return rightLCA;
-        else if(rightLCA == null)
-            return leftLCA;
-
-        else
+        if(root == null || root == p || root == q)
             return root;
         
+        TreeNode lLCA = lowestCommonAncestor(root.left, p, q);
+        TreeNode rLCA = lowestCommonAncestor(root.right, p, q);
+        if(lLCA != null && rLCA != null)
+            return root;
+        
+        return (lLCA != null) ? lLCA : rLCA;
     }
 }
