@@ -4,7 +4,7 @@ class Solution {
         if(i < 0 || j < 0) 
             return 0;
 
-        if(s1.charAt(i) == (s2.charAt(j)))
+        if(s1.charAt(i) == s2.charAt(j))
             return 1 + helper(i-1, j-1, s1, s2);
         return 0 + Math.max(helper(i, j-1, s1, s2), helper(i-1, j, s1, s2));
     }
@@ -26,13 +26,13 @@ class Solution {
         int n = s1.length(), m = s2.length();
         int[][] dp = new int[n+1][m+1];
 
-        for(int j=0; j<=m; j++) {
-            dp[0][j] = 0;
-        }
+        // for(int j=0; j<=m; j++) {
+        //     dp[0][j] = 0;
+        // }
 
-        for(int i=0; i<=n; i++) {
-            dp[i][0] = 0;
-        }
+        // for(int i=0; i<=n; i++) {
+        //     dp[i][0] = 0;
+        // }
 
         for(int i=1; i<=n; i++) {
             for(int j=1; j<=m; j++) {
