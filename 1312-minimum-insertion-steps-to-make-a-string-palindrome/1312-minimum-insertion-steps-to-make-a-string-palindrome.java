@@ -29,14 +29,31 @@ class Solution {
         return dp[i][j] = Math.max(memo(i, j-1, s, dp), memo(i+1, j, s, dp));
     }
 
+    private int tabu(int n, String s, int[][] dp) {
+        for(int i=n-1; i>=0; i--) {
+            dp[i][i] = 1;
+
+            for(int j=i+1; j<n; j++) {
+                if(s.charAt(i) == s.charAt(j))
+                    dp[i][j] = 2 + dp[i+1][j-1];
+                else
+                    dp[i][j] = Math.max(dp[i][j-1], dp[i+1][j]);
+            }
+        }
+
+        return dp[0][n-1];
+    }
+
     public int minInsertions(String s) {
         int n = s.length();
         // return n - helper(0, n-1, s);
 
         int[][] dp = new int[n][n];
-        for(int[] arr: dp) {
-            Arrays.fill(arr, -1);
-        }
-        return n - memo(0, n-1, s, dp);
+        // for(int[] arr: dp) {
+        //     Arrays.fill(arr, -1);
+        // }
+        // return n - memo(0, n-1, s, dp);
+
+        return n - tabu(n, s, dp);
     }
 }
