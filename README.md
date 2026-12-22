@@ -115,6 +115,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0139-word-break) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0198-house-robber) |
@@ -182,6 +183,7 @@
 | [0119-pascals-triangle-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0416-partition-equal-subset-sum) |
@@ -250,6 +252,7 @@
 | [0049-group-anagrams](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0139-word-break) |
 | [0202-happy-number](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -271,6 +274,7 @@
 | [0049-group-anagrams](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0067-add-binary) |
 | [0127-word-ladder](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0127-word-ladder) |
+| [0139-word-break](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0139-word-break) |
 | [0389-find-the-difference](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0389-find-the-difference) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0516-longest-palindromic-subsequence](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
@@ -401,6 +405,7 @@
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0139-word-break) |
 | [0692-top-k-frequent-words](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0692-top-k-frequent-words) |
 ## Data Stream
 |  |
@@ -603,4 +608,12 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/1143-longest-common-subsequence) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
