@@ -180,6 +180,7 @@
 | [0055-jump-game](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0072-edit-distance](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0119-pascals-triangle-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0120-triangle) |
@@ -275,6 +276,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0067-add-binary) |
+| [0072-edit-distance](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0139-word-break) |
