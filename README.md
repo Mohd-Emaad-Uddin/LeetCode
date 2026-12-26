@@ -176,6 +176,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0062-unique-paths) |
@@ -274,6 +275,7 @@
 ## String
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0072-edit-distance) |
@@ -421,6 +423,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0135-candy) |
@@ -443,6 +446,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/0044-wildcard-matching) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mohd-Emaad-Uddin/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
