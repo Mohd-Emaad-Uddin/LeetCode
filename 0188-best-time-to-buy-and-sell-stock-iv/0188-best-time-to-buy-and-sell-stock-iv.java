@@ -21,13 +21,28 @@ class Solution {
             return dp[idx][transNo] = Math.max(arr[idx] + memo(idx+1, transNo+1, arr, k, dp), 0 + memo(idx+1, transNo, arr, k, dp));
     }
 
+    private int tabu(int n, int[] arr, int k, int[][] dp) {
+        for(int idx=n-1; idx>=0; idx--) {
+            for(int transNo=2*k-1; transNo>=0; transNo--) {
+                if(transNo % 2 == 0) // buy
+                    dp[idx][transNo] = Math.max(-arr[idx] + dp[idx+1][transNo+1], 0 + dp[idx+1][transNo]);
+                else  // sell
+                    dp[idx][transNo] = Math.max(arr[idx] + dp[idx+1][transNo+1], 0 + dp[idx+1][transNo]);
+            }
+        }
+
+        return dp[0][0];
+    }       
+
     public int maxProfit(int k, int[] arr) {
         int n = arr.length;
         // return helper(0, 0, arr, k);
-        int[][] dp = new int[n][2*k];
-        for(int[] ar: dp) {
-            Arrays.fill(ar, -1);
-        }
-        return memo(0, 0, arr, k, dp);
+        // int[][] dp = new int[n][2*k];
+        // for(int[] ar: dp) {
+        //     Arrays.fill(ar, -1);
+        // }
+        // return memo(0, 0, arr, k, dp);
+        int[][] dp = new int[n+1][2*k+1];
+        return tabu(n, arr, k, dp);
     }
 }
