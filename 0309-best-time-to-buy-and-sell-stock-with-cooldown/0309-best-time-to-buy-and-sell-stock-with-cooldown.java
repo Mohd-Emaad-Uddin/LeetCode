@@ -29,13 +29,31 @@ class Solution {
         return dp[idx][buy] = profit;
     }
 
+    private int tabu(int n, int[] arr, int[][] dp) {
+        for(int idx=n-1; idx>=0; idx--) {
+            for(int buy=0; buy<=1; buy++) {
+                int profit = 0;
+                if(buy == 1) 
+                    profit = Math.max(-arr[idx] + dp[idx+1][0], 0 + dp[idx+1][1]);
+                else 
+                    profit = Math.max(arr[idx] + dp[idx+2][1], 0 + dp[idx+1][0]);
+
+                dp[idx][buy] = profit;
+            }
+        }
+
+        return dp[0][1];
+    }
+
     public int maxProfit(int[] arr) {
         int n = arr.length;
         // return helper(0, 1, arr);
-        int[][] dp = new int[n][2];
-        for(int[] ar: dp) {
-            Arrays.fill(ar, -1);
-        }
-        return memo(0, 1, arr, dp);
+        // int[][] dp = new int[n][2];
+        // for(int[] ar: dp) {
+        //     Arrays.fill(ar, -1);
+        // }
+        // return memo(0, 1, arr, dp);
+        int[][] dp = new int[n+2][2];
+        return tabu(n, arr, dp);
     }
 }
