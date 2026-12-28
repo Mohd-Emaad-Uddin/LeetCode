@@ -1,0 +1,41 @@
+class Solution {
+
+    private int helper(int idx, int buy, int[] arr, int fee) {
+        if(idx == arr.length)
+            return 0;
+            
+        int profit = 0;
+        if(buy == 1)
+            profit = Math.max(-arr[idx] + helper(idx+1, 0, arr, fee), 0 + helper(idx+1, 1, arr, fee));
+        else
+            profit = Math.max(arr[idx] + helper(idx+1, 1, arr, fee) - fee, 0 + helper(idx+1, 0, arr, fee));
+        
+        return profit;
+    }
+
+    private int memo(int idx, int buy, int[] arr, int fee, int[][] dp) {
+        if(idx == arr.length)
+            return 0;
+
+        if(dp[idx][buy] != -1)
+            return dp[idx][buy];
+
+        int profit = 0;
+        if(buy == 1)
+            profit = Math.max(-arr[idx] + memo(idx+1, 0, arr, fee, dp), 0 + memo(idx+1, 1, arr, fee, dp));
+        else
+            profit = Math.max(arr[idx] + memo(idx+1, 1, arr, fee, dp) - fee, 0 + memo(idx+1, 0, arr, fee, dp));
+        
+        return dp[idx][buy] = profit;
+    }
+
+    public int maxProfit(int[] arr, int fee) {
+        int n = arr.length;
+        // return helper(0, 1, arr, fee);
+        int[][] dp = new int[n][2];
+        for(int[] ar: dp) {
+            Arrays.fill(ar, -1);
+        }
+        return memo(0, 1, arr, fee, dp);
+    }
+}
