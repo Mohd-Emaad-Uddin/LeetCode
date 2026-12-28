@@ -45,6 +45,25 @@ class Solution {
         return dp[0][1];
     }
 
+    private int spaceOpt(int n, int[] arr, int fee) {
+        int[] prev = new int[2];
+        for(int idx=n-1; idx>=0; idx--) {
+            int[] curr = new int[2];
+            for(int buy=0; buy<=1; buy++) {
+                int profit = 0;
+                if(buy == 1)
+                    profit = Math.max(-arr[idx] + prev[0], 0 + prev[1]);
+                else
+                    profit = Math.max(arr[idx] + prev[1] - fee, 0 + prev[0]);
+                
+                curr[buy] = profit;
+            }
+            prev = curr;
+        }
+
+        return prev[1];
+    }
+
     public int maxProfit(int[] arr, int fee) {
         int n = arr.length;
         // return helper(0, 1, arr, fee);
@@ -54,7 +73,8 @@ class Solution {
         // }
         // return memo(0, 1, arr, fee, dp);
 
-        int[][] dp = new int[n+1][2];
-        return tabu(n, arr, fee, dp);
+        // int[][] dp = new int[n+1][2];
+        // return tabu(n, arr, fee, dp);
+        return spaceOpt(n, arr, fee);
     }
 }
