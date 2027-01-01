@@ -39,7 +39,6 @@ class Solution {
         }
 
         return sb.reverse().toString();
-        // return dp[n][m];
     }
 
     public String shortestCommonSupersequence(String s1, String s2) {
@@ -47,9 +46,6 @@ class Solution {
         int m = s2.length();
         // System.out.println(helper(n-1, m-1, s1, s2));
         int[][] dp = new int[n+1][m+1];
-
-        // int len = tabu(n, m, s1, s2, dp);
-        // System.out.println(n + m - len);
         return tabu(n, m, s1, s2, dp);
     }
 }
